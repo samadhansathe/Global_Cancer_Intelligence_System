@@ -12,6 +12,14 @@ The final result is **OncoVision AI**, an interactive Streamlit application that
 
 ---
 
+## Live Application
+
+🚀 **[Open OncoVision AI](https://oncovision-ai.streamlit.app)**
+
+Explore the interactive cancer analytics dashboard and AI-powered severity prediction system.
+
+---
+
 # Table of Contents
 
 - [Project Overview](#project-overview)
